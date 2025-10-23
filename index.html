@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 320px;
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #444;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <h2>Student Form</h2>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" 
+    placeholder="Enter your name" required>
+
+    <label for="dept">Department Name</label>
+    <input type="text" id="dept" name="dept" 
+    placeholder="Enter department name" required>
+
+    <label for="semester">Which Semester</label>
+    <select id="semester" name="semester" required>
+      <option value="">Select Semester</option>
+      <option value="1">1st Semester</option>
+      <option value="2">2nd Semester</option>
+      <option value="3">3rd Semester</option>
+      <option value="4">4th Semester</option>
+      <option value="5">5th Semester</option>
+      <option value="6">6th Semester</option>
+    </select>
+
+    <label for="college">College Name</label>
+    <input type="text" id="college" name="college"
+     placeholder="Enter college name" required>
+
+    <label for="contact">Contact Number</label>
+    <input type="tel" id="contact" name="contact"
+     placeholder="Enter contact number" pattern="[0-9]{10}" required>
+
+    <label for="email">Gmail</label>
+    <input type="email" id="email" name="email"
+     placeholder="Enter your Gmail" required>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
